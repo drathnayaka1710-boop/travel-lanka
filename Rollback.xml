@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Lanka | Discover the Beauty of Sri Lanka</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-leaf"></i> Travel<span>Lanka</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-gold nav-cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-badge"><i class="fa-solid fa-compass"></i> Explore Paradise</span>
+      <h1>Discover the Beauty of Sri Lanka</h1>
+      <p>Your Journey Begins Here – Explore Paradise with Travel Lanka.</p>
+      <div class="hero-buttons">
+        <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        <a href="#packages" class="btn btn-outline">View Packages</a>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-wrapper container">
+      <form id="searchForm" class="search-bar">
+        <div class="search-group">
+          <i class="fa-solid fa-location-dot"></i>
+          <input type="text" id="searchInput" placeholder="Search destinations (e.g., Ella, Sigiriya, Galle)..." />
+        </div>
+        <div class="search-group">
+          <i class="fa-solid fa-suitcase-rolling"></i>
+          <select id="experienceSelect">
+            <option value="all">All Experiences</option>
+            <option value="Beach Adventures">Beach Adventures</option>
+            <option value="Wildlife Safaris">Wildlife Safaris</option>
+            <option value="Mountain Hiking">Mountain Hiking</option>
+            <option value="Cultural Experiences">Cultural Experiences</option>
+            <option value="Waterfall Exploring">Waterfall Exploring</option>
+            <option value="Surfing">Surfing</option>
+            <option value="Train Journeys">Train Journeys</option>
+            <option value="Camping and Nature">Camping and Nature</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold">
+          <i class="fa-solid fa-magnifying-glass"></i> Search
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Popular Destinations -->
+  <section id="destinations" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Top Picks</span>
+        <h2>Popular Destinations</h2>
+        <p>From misty highlands and ancient rock fortresses to golden southern beaches.</p>
+      </div>
+
+      <!-- Interactive Filter Buttons -->
+      <div class="filter-buttons reveal" id="destFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hill">Hills & Nature</button>
+        <button class="filter-btn" data-filter="beach">Beaches</button>
+        <button class="filter-btn" data-filter="culture">Heritage & Culture</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+      </div>
+
+      <div class="grid-3" id="destinationsGrid">
+        <!-- Cards rendered dynamically by script.js -->
+      </div>
+      <p id="noResultsMsg" class="no-results hidden">No destinations match your search. Try another keyword!</p>
+    </div>
+  </section>
+
+  <!-- Travel Experiences -->
+  <section id="experiences" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Curated Adventures</span>
+        <h2>Travel Experiences</h2>
+        <p>Choose your vibe and experience the island the way you love most.</p>
+      </div>
+
+      <div class="grid-4" id="experiencesGrid">
+        <div class="exp-card reveal" data-exp="Beach Adventures">
+          <i class="fa-solid fa-umbrella-beach"></i>
+          <h3>Beach Adventures</h3>
+          <p>Relax on golden shores, snorkel coral reefs, and catch breathtaking sunsets.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Wildlife Safaris">
+          <i class="fa-solid fa-paw"></i>
+          <h3>Wildlife Safaris</h3>
+          <p>Spot leopards, elephants, and exotic birds inside lush national parks.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Mountain Hiking">
+          <i class="fa-solid fa-person-hiking"></i>
+          <h3>Mountain Hiking</h3>
+          <p>Trek scenic peaks like Ella Rock, Little Adam's Peak, and Knuckles Range.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Cultural Experiences">
+          <i class="fa-solid fa-gopuram"></i>
+          <h3>Cultural Experiences</h3>
+          <p>Explore UNESCO heritage cities, sacred temples, and traditional dance.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Waterfall Exploring">
+          <i class="fa-solid fa-water"></i>
+          <h3>Waterfall Exploring</h3>
+          <p>Discover cascading wonders hidden across the central highlands.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Surfing">
+          <i class="fa-solid fa-person-snowboarding"></i>
+          <h3>Surfing</h3>
+          <p>Ride world-class waves in Arugam Bay, Weligama, and Hikkaduwa.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Train Journeys">
+          <i class="fa-solid fa-train"></i>
+          <h3>Train Journeys</h3>
+          <p>Take the iconic blue train winding through misty emerald tea estates.</p>
+        </div>
+        <div class="exp-card reveal" data-exp="Camping and Nature">
+          <i class="fa-solid fa-campground"></i>
+          <h3>Camping and Nature</h3>
+          <p>Sleep under the stars surrounded by serene forests and mountain air.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour Packages -->
+  <section id="packages" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Sample Itineraries</span>
+        <h2>Tour Packages</h2>
+        <p>Customizable Sri Lankan tours designed for every budget and schedule. <em>(All prices are sample LKR estimates per person.)</em></p>
+      </div>
+
+      <div class="grid-2" id="packagesGrid">
+        <!-- Package 1 -->
+        <article class="package-card reveal">
+          <div class="package-img">
+            <img src="https://images.unsplash.com/photo-1586613835341-78c143aef52c?auto=format&fit=crop&w=800&q=80" alt="3 Days Sri Lanka Tour - Sigiriya" loading="lazy" />
+            <span class="package-badge">Popular</span>
+          </div>
+          <div class="package-body">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 3 Days / 2 Nights</span>
+              <span class="price">LKR 65,000 <small>(Sample)</small></span>
+            </div>
+            <h3>3 Days Sri Lanka Tour</h3>
+            <p>A quick heritage and hill-country escape covering Sigiriya, Dambulla Cave Temple, and Kandy.</p>
+            <div class="package-actions">
+              <button class="btn btn-outline-dark view-details-btn" data-pkg="3 Days Sri Lanka Tour" data-price="LKR 65,000" data-duration="3 Days / 2 Nights" data-desc="Day 1: Airport pickup & Sigiriya Lion Rock. Day 2: Dambulla Caves & Kandy Temple of the Tooth. Day 3: Royal Botanical Gardens & return.">View Details</button>
+              <button class="btn btn-primary book-pkg-btn" data-dest="Sigiriya & Kandy">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 2 -->
+        <article class="package-card reveal">
+          <div class="package-img">
+            <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=800&q=80" alt="5 Days Adventure Tour - Ella Train" loading="lazy" />
+            <span class="package-badge gold">Best Seller</span>
+          </div>
+          <div class="package-body">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+              <span class="price">LKR 115,000 <small>(Sample)</small></span>
+            </div>
+            <h3>5 Days Adventure Tour</h3>
+            <p>Experience white-water rafting in Kitulgala, hiking in Ella, the scenic train ride, and a Yala safari.</p>
+            <div class="package-actions">
+              <button class="btn btn-outline-dark view-details-btn" data-pkg="5 Days Adventure Tour" data-price="LKR 115,000" data-duration="5 Days / 4 Nights" data-desc="Day 1: Kitulgala rafting. Day 2: Nuwara Eliya tea country. Day 3: Scenic train to Ella & Nine Arch Bridge. Day 4: Yala National Park safari. Day 5: South coast return.">View Details</button>
+              <button class="btn btn-primary book-pkg-btn" data-dest="Ella & Yala National Park">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="package-card reveal">
+          <div class="package-img">
+            <img src="https://images.unsplash.com/photo-1578530332818-6ba472e67b9f?auto=format&fit=crop&w=800&q=80" alt="7 Days Island Explorer - Mirissa" loading="lazy" />
+          </div>
+          <div class="package-body">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span class="price">LKR 165,000 <small>(Sample)</small></span>
+            </div>
+            <h3>7 Days Island Explorer</h3>
+            <p>The ultimate blend of culture, misty mountains, wildlife safaris, and sunny southern beaches.</p>
+            <div class="package-actions">
+              <button class="btn btn-outline-dark view-details-btn" data-pkg="7 Days Island Explorer" data-price="LKR 165,000" data-duration="7 Days / 6 Nights" data-desc="Includes Sigiriya, Kandy, Nuwara Eliya, Ella, Yala Safari, Mirissa whale watching, and Galle Fort sunset walk.">View Details</button>
+              <button class="btn btn-primary book-pkg-btn" data-dest="Mirissa & Galle Fort">Book Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 4 -->
+        <article class="package-card reveal">
+          <div class="package-img">
+            <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80" alt="10 Days Complete Sri Lanka Tour" loading="lazy" />
+            <span class="package-badge">Complete</span>
+          </div>
+          <div class="package-body">
+            <div class="package-meta">
+              <span><i class="fa-regular fa-clock"></i> 10 Days / 9 Nights</span>
+              <span class="price">LKR 245,000 <small>(Sample)</small></span>
+            </div>
+            <h3>10 Days Complete Sri Lanka Tour</h3>
+            <p>A comprehensive island journey from Anuradhapura & Trincomalee to Ella, Yala, and Galle Fort.</p>
+            <div class="package-actions">
+              <button class="btn btn-outline-dark view-details-btn" data-pkg="10 Days Complete Sri Lanka Tour" data-price="LKR 245,000" data-duration="10 Days / 9 Nights" data-desc="Full island loop featuring Anuradhapura, Sigiriya, Trincomalee beaches, Kandy, Nuwara Eliya, Ella, Yala, Mirissa, and Galle Fort.">View Details</button>
+              <button class="btn btn-primary book-pkg-btn" data-dest="Complete Sri Lanka">Book Now</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9?auto=format&fit=crop&w=900&q=80" alt="Sri Lanka Tea Plantations" loading="lazy" />
+        <div class="about-exp-badge">
+          <strong>100%</strong>
+          <span>Local Expertise</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="section-tag">About Us</span>
+        <h2>Crafting Unforgettable Sri Lankan Journeys</h2>
+        <p>At <strong>Travel Lanka</strong>, we help local and international travelers discover the true soul of Sri Lanka through authentic, seamless, and unforgettable travel experiences.</p>
+        <div class="mission-box">
+          <h4><i class="fa-solid fa-bullseye"></i> Our Mission</h4>
+          <p>To showcase Sri Lanka's natural beauty, rich heritage, and warm hospitality while ensuring sustainable, safe, and personalized travel for every guest.</p>
+        </div>
+        <h4 class="why-title">Why Choose Travel Lanka?</h4>
+        <ul class="about-features">
+          <li><i class="fa-solid fa-circle-check"></i> <strong>Professional Service:</strong> Dedicated travel planners and licensed tour guides.</li>
+          <li><i class="fa-solid fa-circle-check"></i> <strong>Local Travel Experiences:</strong> Hidden gems, authentic cuisine, and cultural immersion.</li>
+          <li><i class="fa-solid fa-circle-check"></i> <strong>Safe & Comfortable Journeys:</strong> Modern air-conditioned vehicles and 24/7 support.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Visual Journey</span>
+        <h2>Gallery</h2>
+        <p>A glimpse into Sri Lanka's beaches, mountains, wildlife, temples, and waterfalls.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1586613835341-78c143aef52c?auto=format&fit=crop&w=700&q=80" alt="Sigiriya Rock Fortress" loading="lazy" /><span>Heritage</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=700&q=80" alt="Nine Arch Bridge Ella" loading="lazy" /><span>Mountains</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578530332818-6ba472e67b9f?auto=format&fit=crop&w=700&q=80" alt="Mirissa Beach" loading="lazy" /><span>Beaches</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=700&q=80" alt="Sri Lankan Elephant Wildlife" loading="lazy" /><span>Wildlife</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1588598198321-9735fd52455b?auto=format&fit=crop&w=700&q=80" alt="Sri Lanka Waterfall" loading="lazy" /><span>Waterfalls</span></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1588416936097-41850ab3d86d?auto=format&fit=crop&w=700&q=80" alt="Galle Fort Lighthouse" loading="lazy" /><span>Culture</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews (Demo Content) -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Demo Testimonials</span>
+        <h2>Customer Reviews</h2>
+        <p><em>Note: The reviews below are demonstration content for preview purposes.</em></p>
+      </div>
+      <div class="grid-3">
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"The 7-day Island Explorer tour was seamless! Our driver was friendly and the train ride to Ella was unforgettable."</p>
+          <div class="reviewer">
+            <img src="https://i.pravatar.cc/100?img=32" alt="Sarah Jenkins" />
+            <div>
+              <strong>Sarah Jenkins</strong>
+              <span>United Kingdom (Sample)</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Spotting a leopard at Yala National Park and watching the sunset at Galle Fort were the highlights of our trip."</p>
+          <div class="reviewer">
+            <img src="https://i.pravatar.cc/100?img=11" alt="Kasun Perera" />
+            <div>
+              <strong>Kasun Perera</strong>
+              <span>Sri Lanka (Sample)</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <p>"Professional service from start to finish. Travel Lanka customized every stop to fit our family perfectly."</p>
+          <div class="reviewer">
+            <img src="https://i.pravatar.cc/100?img=47" alt="Elena Rostova" />
+            <div>
+              <strong>Elena Rostova</strong>
+              <span>Germany (Sample)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact and Booking -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact & Booking</h2>
+        <p>Ready to plan your Sri Lankan getaway? Send us your details and we will reply promptly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's Plan Your Trip</h3>
+          <p>Reach out to our team for custom itineraries, hotel bookings, airport transfers, and guided tours.</p>
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><strong>Address</strong><span>No. 42 Galle Road, Colombo 03, Sri Lanka</span></div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div><strong>Phone</strong><span>+94 11 234 5678 / +94 77 123 4567</span></div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div><strong>Email</strong><span>hello@travellanka.example.com</span></div>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form reveal" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="+94 77 123 4567" required />
+            </div>
+            <div class="form-group">
+              <label for="destination">Destination *</label>
+              <select id="destination" required>
+                <option value="">Select a destination</option>
+                <option value="Ella">Ella</option>
+                <option value="Sigiriya">Sigiriya</option>
+                <option value="Kandy">Kandy</option>
+                <option value="Galle Fort">Galle Fort</option>
+                <option value="Mirissa">Mirissa</option>
+                <option value="Nuwara Eliya">Nuwara Eliya</option>
+                <option value="Yala National Park">Yala National Park</option>
+                <option value="Arugam Bay">Arugam Bay</option>
+                <option value="Anuradhapura">Anuradhapura</option>
+                <option value="Trincomalee">Trincomalee</option>
+                <option value="Complete Sri Lanka">Complete Sri Lanka Tour</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="travelDate">Travel Date *</label>
+              <input type="date" id="travelDate" required />
+            </div>
+            <div class="form-group">
+              <label for="travelers">Number of Travelers *</label>
+              <input type="number" id="travelers" min="1" max="30" value="2" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your preferences, hotel style, or special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Booking Request</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="logo footer-logo"><i class="fa-solid fa-leaf"></i> Travel<span>Lanka</span></a>
+        <p>Your trusted partner for exploring the tropical paradise of Sri Lanka with comfort, safety, and local insight.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Popular Destinations</h4>
+        <ul>
+          <li><a href="#destinations">Ella</a></li>
+          <li><a href="#destinations">Sigiriya</a></li>
+          <li><a href="#destinations">Kandy</a></li>
+          <li><a href="#destinations">Galle Fort</a></li>
+          <li><a href="#destinations">Mirissa</a></li>
+          <li><a href="#destinations">Yala National Park</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Details</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> Colombo 03, Sri Lanka</li>
+          <li><i class="fa-solid fa-phone"></i> +94 11 234 5678</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@travellanka.example.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Travel Lanka. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Package Details Modal -->
+  <div id="packageModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <h3 id="modalTitle">Package Title</h3>
+      <p class="modal-meta"><span id="modalDuration"></span> | <strong id="modalPrice"></strong></p>
+      <p id="modalDesc"></p>
+      <a href="#contact" class="btn btn-primary" id="modalBookBtn">Book This Package</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+2. style.css
+CSS
+/* ===== CSS Variables & Theme ===== */
+:root {
+  --green: #0b6e4f;
+  --green-dark: #074f38;
+  --ocean: #0077b6;
+  --gold: #e9a825;
+  --gold-dark: #c98e16;
+  --white: #ffffff;
+  --light: #f4f8f7;
+  --text: #1f2933;
+  --muted: #52606d;
+  --border: #dce5e2;
+  --shadow: 0 12px 30px rgba(7, 79, 56, 0.08);
+  --radius: 14px;
+  --transition: all 0.3s ease;
+}
+
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.25;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.bg-light {
+  background: var(--light);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--green);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #1f2933;
+  font-weight: 600;
+}
+
+.btn-gold:hover {
+  background: var(--gold-dark);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--green);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--ocean);
+  border: 2px solid var(--ocean);
+}
+
+.btn-outline-dark:hover {
+  background: var(--ocean);
+  color: var(--white);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 18px 0;
+  transition: var(--transition);
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 12px 0;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo i {
+  color: var(--gold);
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.navbar.scrolled .logo {
+  color: var(--green-dark);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 500;
+  position: relative;
+  transition: var(--transition);
+}
+
+.navbar.scrolled .nav-links a {
+  color: var(--text);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: var(--gold);
+  transition: var(--transition);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.navbar.scrolled .hamburger {
+  color: var(--green-dark);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  min-height: 96vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  background: url('https://images.unsplash.com/photo-1586613835341-78c143aef52c?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+  padding: 120px 0 80px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(7, 79, 56, 0.78), rgba(0, 119, 182, 0.58));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(233, 168, 37, 0.2);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin-bottom: 30px;
+  color: #f0f7f5;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ===== Search Bar ===== */
+.search-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-top: 48px;
+}
+
+.search-bar {
+  background: var(--white);
+  padding: 12px;
+  border-radius: 60px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr auto;
+  gap: 12px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+}
+
+.search-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 18px;
+  border-right: 1px solid var(--border);
+}
+
+.search-group i {
+  color: var(--green);
+}
+
+.search-group input,
+.search-group select {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: transparent;
+}
+
+/* ===== Section Headers ===== */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--ocean);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.section-header h2 {
+  font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+  color: var(--green-dark);
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  color: var(--muted);
+}
+
+/* ===== Grids ===== */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* ===== Filter Buttons ===== */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.filter-btn {
+  padding: 9px 20px;
+  border-radius: 50px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--text);
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+}
+
+/* ===== Destination Cards ===== */
+.dest-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-card:hover {
+  transform: translateY(-8px);
+}
+
+.dest-img {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.dest-img img {
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.dest-card:hover .dest-img img {
+  transform: scale(1.08);
+}
+
+.dest-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(11, 110, 79, 0.9);
+  color: var(--white);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.dest-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-body h3 {
+  color: var(--green-dark);
+  margin-bottom: 8px;
+}
+
+.dest-body p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.no-results {
+  text-align: center;
+  margin-top: 24px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* ===== Experience Cards ===== */
+.exp-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 22px;
+  text-align: center;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.exp-card i {
+  font-size: 2.2rem;
+  color: var(--ocean);
+  margin-bottom: 14px;
+  transition: var(--transition);
+}
+
+.exp-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: var(--green-dark);
+}
+
+.exp-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.exp-card:hover {
+  background: var(--green);
+  color: var(--white);
+  transform: translateY(-6px);
+  border-color: var(--green);
+}
+
+.exp-card:hover i,
+.exp-card:hover h3,
+.exp-card:hover p {
+  color: var(--white);
+}
+
+/* ===== Package Cards ===== */
+.package-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
+}
+
+.package-img {
+  position: relative;
+  height: 240px;
+}
+
+.package-img img {
+  height: 100%;
+}
+
+.package-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: var(--ocean);
+  color: var(--white);
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.package-badge.gold {
+  background: var(--gold);
+  color: #1f2933;
+}
+
+.package-body {
+  padding: 24px;
+}
+
+.package-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.package-meta .price {
+  color: var(--green);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.package-body h3 {
+  color: var(--green-dark);
+  margin-bottom: 10px;
+}
+
+.package-body p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin-bottom: 20px;
+}
+
+.package-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ===== About Us ===== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  height: 430px;
+}
+
+.about-exp-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: var(--gold);
+  color: #1f2933;
+  padding: 18px 24px;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.about-exp-badge strong {
+  display: block;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.about-content h2 {
+  font-size: 2.2rem;
+  color: var(--green-dark);
+  margin-bottom: 16px;
+}
+
+.mission-box {
+  background: var(--light);
+  border-left: 4px solid var(--green);
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.why-title {
+  margin: 18px 0 10px;
+  color: var(--ocean);
+}
+
+.about-features {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.about-features i {
+  color: var(--green);
+  margin-right: 8px;
+}
+
+/* ===== Gallery ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 240px;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
+  color: var(--white);
+  font-weight: 500;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* ===== Reviews ===== */
+.review-card {
+  background: var(--light);
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.stars {
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.review-card p {
+  font-style: italic;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewer img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.reviewer span {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+/* ===== Contact & Booking ===== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr;
+  gap: 40px;
+}
+
+.contact-info {
+  background: linear-gradient(135deg, var(--green-dark), var(--ocean));
+  color: var(--white);
+  padding: 36px;
+  border-radius: var(--radius);
+}
+
+.contact-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.contact-info p {
+  opacity: 0.9;
+  margin-bottom: 26px;
+}
+
+.info-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.info-item i {
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-top: 4px;
+}
+
+.info-item strong,
+.info-item span {
+  display: block;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  transition: var(--transition);
+}
+
+.social-links a:hover {
+  background: var(--gold);
+  color: #1f2933;
+}
+
+.booking-form {
+  background: var(--white);
+  padding: 36px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--ocean);
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.12);
+}
+
+.form-feedback {
+  margin-top: 12px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.form-feedback.success {
+  color: var(--green);
+}
+
+.form-feedback.error {
+  color: #c53030;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #062f23;
+  color: #dce5e2;
+  padding-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 32px;
+  padding-bottom: 42px;
+}
+
+.footer-logo {
+  margin-bottom: 14px;
+}
+
+.footer h4 {
+  color: var(--white);
+  margin-bottom: 16px;
+  font-size: 1.15rem;
+}
+
+.footer ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.footer a:hover {
+  color: var(--gold);
+}
+
+.footer-contact i {
+  color: var(--gold);
+  margin-right: 8px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding: 18px 0;
+  font-size: 0.88rem;
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: grid;
+  place-items: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.modal-content {
+  background: var(--white);
+  max-width: 520px;
+  width: 100%;
+  padding: 32px;
+  border-radius: var(--radius);
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.modal-meta {
+  color: var(--ocean);
+  margin: 10px 0 16px;
+}
+
+.modal-content p {
+  margin-bottom: 22px;
+  color: var(--muted);
+}
+
+/* ===== Scroll Reveal Animation ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 992px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-grid, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
+  .search-bar { grid-template-columns: 1fr; border-radius: var(--radius); }
+  .search-group { border-right: none; border-bottom: 1px solid var(--border); padding: 10px; }
+}
+
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  .nav-links.open a { color: var(--text); }
+  .hamburger { display: block; }
+  .grid-2, .grid-3, .grid-4, .gallery-grid, .form-row { grid-template-columns: 1fr; }
+  .about-exp-badge { right: 16px; bottom: 16px; }
+}
+3. script.js
+JavaScript
+// ===== Destinations Data =====
+const destinations = [
+  {
+    name: "Ella",
+    category: "hill",
+    experience: "Train Journeys",
+    tag: "Hills & Nature",
+    image: "https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&w=800&q=80",
+    desc: "Famous for the Nine Arch Bridge, Little Adam's Peak, misty tea estates, and scenic train rides."
+  },
+  {
+    name: "Sigiriya",
+    category: "culture",
+    experience: "Cultural Experiences",
+    tag: "Heritage",
+    image: "https://images.unsplash.com/photo-1586613835341-78c143aef52c?auto=format&fit=crop&w=800&q=80",
+    desc: "An iconic ancient rock fortress rising dramatically above lush jungles with panoramic views."
+  },
+  {
+    name: "Kandy",
+    category: "culture",
+    experience: "Cultural Experiences",
+    tag: "Heritage",
+    image: "https://images.unsplash.com/photo-1575986767340-5d17ae767ab0?auto=format&fit=crop&w=800&q=80",
+    desc: "The cultural capital home to the sacred Temple of the Tooth Relic and serene Kandy Lake."
+  },
+  {
+    name: "Galle Fort",
+    category: "culture",
+    experience: "Cultural Experiences",
+    tag: "Heritage",
+    image: "https://images.unsplash.com/photo-1588416936097-41850ab3d86d?auto=format&fit=crop&w=800&q=80",
+    desc: "A charming UNESCO World Heritage Dutch fort with cobbled streets, boutiques, and ocean views."
+  },
+  {
+    name: "Mirissa",
+    category: "beach",
+    experience: "Beach Adventures",
+    tag: "Beaches",
+    image: "https://images.unsplash.com/photo-1578530332818-6ba472e67b9f?auto=format&fit=crop&w=800&q=80",
+    desc: "A tropical beach paradise known for Coconut Tree Hill, whale watching, and laid-back sunsets."
+  },
+  {
+    name: "Nuwara Eliya",
+    category: "hill",
+    experience: "Waterfall Exploring",
+    tag: "Hills & Nature",
+    image: "https://images.unsplash.com/photo-1566296314736-6eaac1ca0cb9?auto=format&fit=crop&w=800&q=80",
+    desc: "Known as 'Little England' with cool mountain air, colonial bungalows, and rolling tea plantations."
+  },
+  {
+    name: "Yala National Park",
+    category: "wildlife",
+    experience: "Wildlife Safaris",
+    tag: "Wildlife",
+    image: "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80",
+    desc: "Sri Lanka's premier wildlife sanctuary famous for leopards, elephants, and rich biodiversity."
+  },
+  {
+    name: "Arugam Bay",
+    category: "beach",
+    experience: "Surfing",
+    tag: "Beaches",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    desc: "A world-renowned east coast surfing destination with golden sands and relaxed coastal vibes."
+  },
+  {
+    name: "Anuradhapura",
+    category: "culture",
+    experience: "Cultural Experiences",
+    tag: "Heritage",
+    image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80",
+    desc: "An ancient sacred city filled with towering stupas, monastic ruins, and the Sri Maha Bodhi tree."
+  },
+  {
+    name: "Trincomalee",
+    category: "beach",
+    experience: "Beach Adventures",
+    tag: "Beaches",
+    image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80",
+    desc: "Crystal-clear waters, Pigeon Island snorkeling, and the cliffside Koneswaram Temple."
+  }
+];
+
+// ===== Render Destinations =====
+const destinationsGrid = document.getElementById("destinationsGrid");
+const noResultsMsg = document.getElementById("noResultsMsg");
+
+function renderDestinations(list) {
+  destinationsGrid.innerHTML = "";
+  if (list.length === 0) {
+    noResultsMsg.classList.remove("hidden");
+    return;
+  }
+  noResultsMsg.classList.add("hidden");
+
+  list.forEach((item) => {
+    const card = document.createElement("article");
+    card.className = "dest-card";
+    card.innerHTML = `
+      <div class="dest-img">
+        <img src="${item.image}" alt="${item.name}, Sri Lanka" loading="lazy" />
+        <span class="dest-tag">${item.tag}</span>
+      </div>
+      <div class="dest-body">
+        <h3>${item.name}</h3>
+        <p>${item.desc}</p>
+        <button class="btn btn-primary explore-dest-btn" data-dest="${item.name}">Explore ${item.name}</button>
+      </div>
+    `;
+    destinationsGrid.appendChild(card);
+  });
+
+  // Attach Explore buttons to jump to booking form with destination selected
+  document.querySelectorAll(".explore-dest-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.getElementById("destination").value = btn.dataset.dest;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    });
+  });
+}
+
+renderDestinations(destinations);
+
+// ===== Filter Buttons =====
+const filterBtns = document.querySelectorAll(".filter-btn");
+filterBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    const filter = btn.dataset.filter;
+    const filtered = filter === "all"
+      ? destinations
+      : destinations.filter((d) => d.category === filter);
+    renderDestinations(filtered);
+  });
+});
+
+// ===== Hero Search Functionality =====
+document.getElementById("searchForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const query = document.getElementById("searchInput").value.trim().toLowerCase();
+  const exp = document.getElementById("experienceSelect").value;
+
+  const filtered = destinations.filter((d) => {
+    const matchesText = d.name.toLowerCase().includes(query) || d.desc.toLowerCase().includes(query);
+    const matchesExp = exp === "all" || d.experience === exp;
+    return matchesText && matchesExp;
+  });
+
+  renderDestinations(filtered);
+  document.getElementById("destinations").scrollIntoView({ behavior: "smooth" });
+});
+
+// ===== Navbar Scroll Effect & Mobile Menu =====
+const navbar = document.getElementById("navbar");
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+window.addEventListener("scroll", () => {
+  navbar.classList.toggle("scrolled", window.scrollY > 50);
+});
+
+hamburger.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-links a").forEach((link) => {
+  link.addEventListener("click", () => navLinks.classList.remove("open"));
+});
+
+// ===== Package Details Modal =====
+const modal = document.getElementById("packageModal");
+const closeModal = document.getElementById("closeModal");
+
+document.querySelectorAll(".view-details-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.getElementById("modalTitle").textContent = btn.dataset.pkg;
+    document.getElementById("modalDuration").textContent = btn.dataset.duration;
+    document.getElementById("modalPrice").textContent = btn.dataset.price + " (Sample)";
+    document.getElementById("modalDesc").textContent = btn.dataset.desc;
+    modal.classList.remove("hidden");
+  });
+});
+
+closeModal.addEventListener("click", () => modal.classList.add("hidden"));
+document.getElementById("modalBookBtn").addEventListener("click", () => modal.classList.add("hidden"));
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) modal.classList.add("hidden");
+});
+
+document.querySelectorAll(".book-pkg-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.getElementById("destination").value = btn.dataset.dest;
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  });
+});
+
+// ===== Booking Form Validation =====
+const bookingForm = document.getElementById("bookingForm");
+const formFeedback = document.getElementById("formFeedback");
+
+bookingForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const fullName = document.getElementById("fullName").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const destination = document.getElementById("destination").value;
+  const travelDate = document.getElementById("travelDate").value;
+  const travelers = parseInt(document.getElementById("travelers").value, 10);
+
+  if (!fullName || !email || !phone || !destination || !travelDate || !travelers) {
+    formFeedback.textContent = "Please fill in all required fields marked with *.";
+    formFeedback.className = "form-feedback error";
+    return;
+  }
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+    formFeedback.textContent = "Please enter a valid email address.";
+    formFeedback.className = "form-feedback error";
+    return;
+  }
+
+  if (travelers < 1) {
+    formFeedback.textContent = "Number of travelers must be at least 1.";
+    formFeedback.className = "form-feedback error";
+    return;
+  }
+
+  formFeedback.textContent = `Thank you, ${fullName}! Your booking inquiry for ${destination} (${travelers} traveler(s)) has been submitted.`;
+  formFeedback.className = "form-feedback success";
+  bookingForm.reset();
+});
+
+// ===== Scroll Reveal Animation =====
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
